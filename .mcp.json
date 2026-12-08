@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "duedraft": {
+      "type": "http",
+      "url": "https://api.duedraft.ai/mcp"
+    }
+  }
+}
