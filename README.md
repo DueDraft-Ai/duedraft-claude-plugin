@@ -11,6 +11,15 @@ The connection is read-only: it sees only what your role in DueDraft already all
 - The DueDraft connector (MCP, `https://api.duedraft.ai/mcp`). You sign in with your DueDraft account the first time you use it.
 - A `firm-status` skill that helps Claude pick the right DueDraft tool and answer in the format CA firms use.
 
+## What data is sent and kept
+
+- The plugin talks to one server only: DueDraft's own API at `https://api.duedraft.ai/mcp`. Nothing is sent anywhere else.
+- When Claude calls a DueDraft tool, it sends that tool's request (for example a search phrase or a client id) with your DueDraft sign-in. DueDraft answers with data your role can already see in DueDraft: client names, filings and due dates, matters, drafts and team tasks.
+- Everything is read-only. The plugin cannot create, change, file, send or delete anything.
+- DueDraft keeps a short audit line for each tool call: which tool, which user and when. It does not keep your question, Claude's answer or the tool's arguments.
+- Sign-in uses OAuth with your DueDraft account. You can disconnect at any time in DueDraft under Firm settings > Claude and ChatGPT.
+- Privacy policy: https://duedraft.ai/privacy/
+
 ## Try asking
 
 - "What's due this week for my firm?"

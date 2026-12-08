@@ -1,5 +1,6 @@
 {
   "name": "duedraft",
+  "displayName": "DueDraft",
   "version": "1.0.0",
   "description": "Client due dates and drafts. Read-only access to your DueDraft firm: clients, matters, compliance due dates and overdue items, what needs attention, what changed since your last visit, the team board, drafts and search.",
   "author": {
