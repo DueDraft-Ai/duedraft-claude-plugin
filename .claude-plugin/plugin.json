@@ -22,5 +22,6 @@
     "india"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://duedraft.ai/privacy/"
+  "privacyPolicyUrl": "https://duedraft.ai/privacy/",
+  "documentationUrl": "https://duedraft.ai/support/"
 }
