@@ -10,7 +10,7 @@ The connection is read-only: it sees only what your role in DueDraft already all
 
 - The DueDraft connector (MCP, `https://api.duedraft.ai/mcp`). You sign in with your DueDraft account the first time you use it.
 - A `firm-status` skill that helps Claude pick the right DueDraft tool and answer in the format CA firms use.
-- Five ready workflows: `morning-brief` (due, overdue, waiting and what changed), `client-status` (where one client stands), `look-ahead` (every deadline in the next 15 days), `what-changed` (new since your last visit) and `team-week` (who is behind and who has room; for the Owner, Firm Admins and Managers).
+- Four ready workflows: `morning-brief` (due, overdue, waiting and what changed), `client-status` (where one client stands), `look-ahead` (every deadline in the next 15 days) and `what-changed` (new since your last visit).
 - Setup steps: https://duedraft.ai/help/claude-chatgpt/
 
 ## What data is sent and kept
